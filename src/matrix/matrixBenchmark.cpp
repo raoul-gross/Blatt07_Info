@@ -2,13 +2,21 @@
 #include "flatMatrix.h"
 #include "deepMatrix.h"
 
-#include <iostream>
+#include <fstream>
 #include <algorithm>
 
 
-void runExperiment(){
-    std::vector<unsigned int> seeds = {1234,4321,5678,8765};
-    std::vector<size_t> nValues = {64, 128, 256, 512, 1024, 2048, 4096, 8192};
+void runExperiment(std::vector<size_t> nValues, std::vector<unsigned int> seeds){
+    
+    std::ofstream csv("benchmark_results.csv");
+    csv<<"# Seeds used for this runtime experiment: ";
+    for(unsigned int seed: seeds){
+        csv<<seed<<"  ";
+    }
+    csv<<"\n"; 
+
+
+    csv << "Calculationtype,N,DataVolumeBytes,TimeSeconds,ReadRateGBs\n";
     for(size_t n: nValues){
         
         std::vector<double> resultsFlatRow; 
@@ -25,11 +33,16 @@ void runExperiment(){
         } 
 
         // Get median of all Measurements for each category: 
-        
+        double medianFlatRow = getMedianOf(resultsFlatRow); 
+        double medianFlatColumn = getMedianOf(resultsFlatColumns); 
+        double medianDeepRow = getMedianOf(resultsDeepRow);  
         
         // Print out results
-
-
+        double dataVolumeBites = n*n*sizeof(double);
+        csv<<"FlatRow"<<","<<n<<","<<dataVolumeBites<<","<<medianFlatRow<<","<<dataVolumeBites/medianFlatRow<<"\n"; 
+        csv<<"FlatColumn"<<","<<n<<","<<dataVolumeBites<<","<<medianFlatColumn<<","<<dataVolumeBites/medianFlatColumn<<"\n"; 
+        csv<<"DeepRow"<<","<<n<<","<<dataVolumeBites<<","<<medianDeepRow<<","<<dataVolumeBites/medianDeepRow<<"\n"; 
+        
     }
 }
 
@@ -78,6 +91,7 @@ double timeDeepMatrixRowIter(size_t n, unsigned int seed){
     return std::chrono::duration<double>(end - start).count();
 
 }
+
 
 double getMedianOf(std::vector<double> list){
     std::sort(list.begin(), list.end()); 

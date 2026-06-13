@@ -1,7 +1,21 @@
 # ninja log v7
-21	238	8030599366279667	CMakeFiles/program.dir/src/main.cpp.obj	e65f89ce49e8fbca
-350	440	8030599369585659	program.exe	e2da1e6340c90373
-17	146	8030638057358273	build.ninja	cb9f70e7de4c392
-17	146	8030638057318352	C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build/cmake_install.cmake	cb9f70e7de4c392
-24	350	8030599366319668	CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj	cb5b28bfd612be35
-27	350	8030599366349601	CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj	7279fc87a064abbd
+29	275	8030666333763225	CMakeFiles/program.dir/src/main.cpp.obj	1bd9d57a34c30880
+429	529	8030666337765934	program.exe	8faba6200e5bc600
+17	146	8030700896062090	build.ninja	cb9f70e7de4c392
+17	146	8030700896014983	C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build/cmake_install.cmake	cb9f70e7de4c392
+33	404	8030666333803274	CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj	f828428b8f0e6cc1
+38	429	8030666333843239	CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj	390531b9eede31e5
+40	423	8030666333873213	CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj	92572ca15734ae83
+51	955	8030706816755591	CMakeFiles/program.dir/src/main.cpp.obj	1bd9d57a34c30880
+63	988	8030706816868273	CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj	f828428b8f0e6cc1
+74	1031	8030706816990144	CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj	92572ca15734ae83
+1032	1314	8030706826556806	program.exe	8faba6200e5bc600
+52	988	8030709474541719	CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj	f828428b8f0e6cc1
+989	1212	8030709483903293	program.exe	8faba6200e5bc600
+56	849	8030727360582342	CMakeFiles/program.dir/src/main.cpp.obj	1bd9d57a34c30880
+69	1048	8030727360712105	CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj	92572ca15734ae83
+1048	1329	8030727370491878	program.exe	8faba6200e5bc600
+55	1005	8030729888606300	CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj	92572ca15734ae83
+1006	1264	8030729898118793	program.exe	8faba6200e5bc600
+58	1036	8030731942165794	CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj	92572ca15734ae83
+1038	1278	8030731951900447	program.exe	8faba6200e5bc600

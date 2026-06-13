@@ -1,17 +1,16 @@
 
 #include <iostream> 
-#include "matrix/flatMatrix.h"
-#include "matrix/deepMatrix.h"
+#include "matrix/matrixBenchmark.h"
 
 
 int main(){
-
-    FlatMatrix m = FlatMatrix::RNGflatMatrix(5,5,124); 
-    std::cout<<"Das ist m:\n"; 
-    m.printValues();  
-    DeepMatrix n = DeepMatrix::RNGdeepMatrix(5,5,124);
-    std::cout<<"Das ist n:\n"; 
-    n.printValues(); 
+    
+    
+    
+    // Exercise 7.1
+    std::vector<size_t> nValues = {64, 128, 256, 512, 1024, 2048, 4096};
+    std::vector<unsigned int> seeds = {1234,4321,5678,8765};
+    runExperiment(nValues, seeds); 
 
     return 0; 
 }

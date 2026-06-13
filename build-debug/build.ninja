@@ -73,6 +73,14 @@ build CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj: CXX_COMPILER__progra
   OBJECT_FILE_DIR = CMakeFiles\program.dir\src\matrix
   TARGET_SUPPORT_DIR = CMakeFiles\program.dir
 
+build CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj: CXX_COMPILER__program_unscanned_DEBUG C$:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/src/matrix/matrixBenchmark.cpp || cmake_object_order_depends_target_program
+  CONFIG = DEBUG
+  DEP_FILE = CMakeFiles\program.dir\src\matrix\matrixBenchmark.cpp.obj.d
+  FLAGS = -g -std=gnu++17
+  OBJECT_DIR = CMakeFiles\program.dir
+  OBJECT_FILE_DIR = CMakeFiles\program.dir\src\matrix
+  TARGET_SUPPORT_DIR = CMakeFiles\program.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target program
@@ -81,7 +89,7 @@ build CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj: CXX_COMPILER__progra
 #############################################
 # Link the executable program.exe
 
-build program.exe: CXX_EXECUTABLE_LINKER__program_DEBUG CMakeFiles/program.dir/src/main.cpp.obj CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj
+build program.exe: CXX_EXECUTABLE_LINKER__program_DEBUG CMakeFiles/program.dir/src/main.cpp.obj CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj
   CONFIG = DEBUG
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

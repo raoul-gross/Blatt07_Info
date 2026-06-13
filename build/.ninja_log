@@ -1,0 +1,7 @@
+# ninja log v7
+21	238	8030599366279667	CMakeFiles/program.dir/src/main.cpp.obj	e65f89ce49e8fbca
+350	440	8030599369585659	program.exe	e2da1e6340c90373
+17	146	8030638057358273	build.ninja	cb9f70e7de4c392
+17	146	8030638057318352	C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build/cmake_install.cmake	cb9f70e7de4c392
+24	350	8030599366319668	CMakeFiles/program.dir/src/matrix/flatMatrix.cpp.obj	cb5b28bfd612be35
+27	350	8030599366349601	CMakeFiles/program.dir/src/matrix/deepMatrix.cpp.obj	7279fc87a064abbd

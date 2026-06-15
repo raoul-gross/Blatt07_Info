@@ -22,5 +22,11 @@
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\program.dir\\src\\matrix\\matrixBenchmark.cpp.obj -c C:\\Users\\raoul\\Documents\\Cpp-Dateien\\Blatt07_FleckIlicGross\\src\\matrix\\matrixBenchmark.cpp",
   "file": "C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/src/matrix/matrixBenchmark.cpp",
   "output": "C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build/CMakeFiles/program.dir/src/matrix/matrixBenchmark.cpp.obj"
+},
+{
+  "directory": "C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\program.dir\\src\\zimmer\\exerciseFunctions.cpp.obj -c C:\\Users\\raoul\\Documents\\Cpp-Dateien\\Blatt07_FleckIlicGross\\src\\zimmer\\exerciseFunctions.cpp",
+  "file": "C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/src/zimmer/exerciseFunctions.cpp",
+  "output": "C:/Users/raoul/Documents/Cpp-Dateien/Blatt07_FleckIlicGross/build/CMakeFiles/program.dir/src/zimmer/exerciseFunctions.cpp.obj"
 }
 ]

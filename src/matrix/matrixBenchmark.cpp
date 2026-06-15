@@ -32,7 +32,7 @@ void runExperiment(std::vector<size_t> nValues, std::vector<unsigned int> seeds)
 
         } 
 
-        // Get median of all Measurements for each category: 
+        // Get median of all Time Measurements for each CalculationCategory: 
         double medianFlatRow = getMedianOf(resultsFlatRow); 
         double medianFlatColumn = getMedianOf(resultsFlatColumns); 
         double medianDeepRow = getMedianOf(resultsDeepRow);  
